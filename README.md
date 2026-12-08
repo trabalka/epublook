@@ -47,3 +47,7 @@ Test tool:
 swiftc -O Shared/*.swift Tools/epubdump/main.swift -o /tmp/epubdump
 /tmp/epubdump book.epub /tmp/out && open /tmp/out/index.html
 ```
+
+## License
+
+[MIT](LICENSE)
